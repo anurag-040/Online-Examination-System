@@ -1,0 +1,7 @@
+package com.anurag.examination_system.examination_system.socket.dto;
+
+public enum MessageType {
+    EXAM_EVENT,
+    ACTION,
+    SUBMISSION
+}
