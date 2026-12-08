@@ -8,13 +8,6 @@ Key functionalities include student profile management, question management, exa
 
 <!-- Find more details on this project in the documentation below. -->
 
-## Important Links
-
-| Content           | Link                                       |
-| ----------------- | ------------------------------------------ |
-| API Documentation | [click here]                          |
-| Data Model          | [click here] |
-
 ## Technologies
 
 - **Frontend:** React.js
